@@ -2,9 +2,14 @@
 
 # dependencies
 /node_modules
+node_modules/
 /.pnp
 .pnp.js
 .yarn/install-state.gz
+
+# pnpm
+.pnpm-store/
+pnpm-lock.yaml
 
 /.idea/*
 !/.idea/runConfigurations
@@ -14,6 +19,7 @@
 
 # next.js
 /.next/
+.next/
 /out/
 
 # production
@@ -29,7 +35,12 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
+.env
+.env.local
 .env*.local
+.env.development.local
+.env.test.local
+.env.production.local
 
 # vercel
 .vercel
